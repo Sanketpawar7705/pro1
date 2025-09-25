@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Website — Scolar Dev</title>
+  <meta name="description" content="A clean, responsive HTML website template." />
+  <style>
+    :root{--accent:#2563eb;--bg:#f8fafc;--card:#ffffff;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;line-height:1.5;background:var(--bg);color:#0f172a}
+    header{background:linear-gradient(90deg,#ffffffcc, #f8fafc);backdrop-filter:saturate(120%) blur(6px);position:sticky;top:0;z-index:40;border-bottom:1px solid #e6eef6}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:40px;height:40px;background:var(--accent);border-radius:8px;display:inline-grid;place-items:center;color:#fff;font-weight:700}
+    .navlinks{display:flex;gap:14px}
+    .navlinks a{text-decoration:none;color:inherit;padding:8px 10px;border-radius:8px}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;display:inline-block}
+    /* hero */
+    .hero{padding:60px 0;display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center}
+    .hero h1{font-size:clamp(1.8rem,3.6vw,2.6rem);margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06);border:1px solid #eef6ff}
+    .card h3{margin:0 0 8px}
+    /* services */
+    section{padding:48px 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    /* contact form */
+    form{display:grid;gap:12px}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #dbeafe;font-size:0.95rem}
+    textarea{min-height:120px}
+    footer{padding:28px 0;background:transparent;border-top:1px solid #eef6ff}
+    /* responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.grid-3{grid-template-columns:1fr 1fr}.features{grid-template-columns:1fr 1fr}}
+    @media (max-width:520px){.navlinks{display:none}.brand .site-title{display:none}.grid-3{grid-template-columns:1fr}.card{padding:14px}}
+    .small{font-size:0.9rem;color:var(--muted)}
+    .center{display:flex;align-items:center;justify-content:center}
+    .feature-icon{width:44px;height:44px;border-radius:10px;background:#eef2ff;display:grid;place-items:center;font-weight:700;color:var(--accent)}
+    .hero-illustration{background:linear-gradient(135deg,#f0f9ff,#eef2ff);border-radius:12px;padding:18px;box-shadow:0 8px 20px rgba(15,23,42,0.04)}
+    .socials{display:flex;gap:8px}
+    .socials a{padding:8px;border-radius:8px;text-decoration:none;border:1px solid #eef6ff;display:inline-flex}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <div class="logo">SD</div>
+          <div>
+            <div class="site-title" style="font-weight:700">Scolar Dev</div>
+            <div class="small">Simple responsive template</div>
+          </div>
+        </div>
+        <div class="navlinks" role="navigation" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a class="btn" href="#contact">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Build your project with a clean, responsive template</h1>
+        <p>Ready-to-use HTML template with a modern layout, responsive grid, and small interactions. Perfect for portfolios, small businesses, or demos.</p>
+        <p class="small">Includes: hero, features, services, contact form — single file, no build tools.</p>
+
+        <div class="features" aria-hidden="false">
+          <div class="card">
+            <div style="display:flex;gap:12px;align-items:center">
+              <div class="feature-icon">⚡</div>
+              <div>
+                <h3>Fast</h3>
+                <p class="small">Lightweight and minimal for quick loading.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div style="display:flex;gap:12px;align-items:center">
+              <div class="feature-icon">🎨</div>
+              <div>
+                <h3>Customizable</h3>
+                <p class="small">Change colors, fonts and sections easily.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div style="display:flex;gap:12px;align-items:center">
+              <div class="feature-icon">🔒</div>
+              <div>
+                <h3>Accessible</h3>
+                <p class="small">Semantic HTML and keyboard-friendly navigation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="padding:24px">
+        <div class="hero-illustration">
+          <h3 style="margin:0 0 8px">Quick preview</h3>
+          <p class="small">Use this panel to show an image, a screenshot of your project, or a callout.</p>
+          <div style="height:220px;border-radius:10px;margin-top:12px;background:linear-gradient(180deg,#fff,#f8fafc);display:grid;place-items:center;color:var(--muted);border:1px dashed #e6eef6">Screenshot / Image</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>About</h2>
+        <p class="small">Scolar Dev — a fictional project to demonstrate a simple HTML site structure. You can copy this file, edit content, and deploy anywhere (GitHub Pages, Netlify, Vercel).</p>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Web Development</h3>
+            <p class="small">Static sites, SPAs, and server-rendered apps.</p>
+          </div>
+          <div class="card">
+            <h3>UI/UX Design</h3>
+            <p class="small">Prototyping, responsive design, and accessibility reviews.</p>
+          </div>
+          <div class="card">
+            <h3>Deployments</h3>
+            <p class="small">CI/CD setup and hosting on modern platforms.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <div style="display:grid;grid-template-columns:1fr 380px;gap:18px;align-items:start">
+          <div>
+            <p class="small">Have a project or question? Send a message and we'll get back to you.</p>
+            <form onsubmit="handleContact(event)">
+              <input id="name" placeholder="Your name" required />
+              <input id="email" type="email" placeholder="Email address" required />
+              <textarea id="message" placeholder="Your message" required></textarea>
+              <button class="btn" type="submit">Send Message</button>
+            </form>
+            <p id="sent" class="small" style="display:none;margin-top:8px;color:green">Message ready to send (demo).</p>
+          </div>
+
+          <aside class="card">
+            <h3>Contact info</h3>
+            <p class="small">Email: hello@scolar.dev<br/>Location: India</p>
+            <div style="margin-top:12px" class="socials">
+              <a href="#">GitHub</a>
+              <a href="#">LinkedIn</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container center">
+      <div class="small">© 2025 Scolar Dev — Built with a single HTML file. Modify freely.</div>
